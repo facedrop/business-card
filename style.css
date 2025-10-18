@@ -1,0 +1,20 @@
+body {
+  margin: 20px;
+  font-family: "Roboto", sans-serif;
+}
+
+.profile {
+  width: 120px;
+}
+
+.card {
+  width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  background-color: #28947f;
+  color: #ffef00;
+  border-bottom: 6px solid#00509d;
+}
